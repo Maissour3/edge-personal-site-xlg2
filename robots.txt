@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://personal-site-xlg2.onrender.com/sitemap.xml
